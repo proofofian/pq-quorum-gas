@@ -1,0 +1,251 @@
+{
+  "chain": {
+    "client": "anvil (stopped)",
+    "hardfork": "osaka",
+    "tx_gas_cap": 16777216,
+    "cap_enforced": true
+  },
+  "sources": {
+    "ETHFALCON": "github.com/ZKNoxHQ/ETHFALCON @ 5d60fa1 (main, 2026-11-23), test vector 0 of test/ethfalcon.t.sol",
+    "compiler": "0.8.25+commit.b61c2a91.Emscripten.clang",
+    "settings": "optimizer 10000 runs, evm cancun (ETHFALCON main profile)"
+  },
+  "rows": [
+    {
+      "scheme": "ecdsa-secp256k1",
+      "k": 1,
+      "calldata_bytes": 388,
+      "calldata_tokens": 712,
+      "signature_tokens": 260.0,
+      "status": "ok",
+      "gas_used": 38424,
+      "estimate": 38424
+    },
+    {
+      "scheme": "ecdsa-secp256k1",
+      "k": 2,
+      "calldata_bytes": 580,
+      "calldata_tokens": 1108,
+      "signature_tokens": 260.0,
+      "status": "ok",
+      "gas_used": 46678,
+      "estimate": 46678
+    },
+    {
+      "scheme": "ecdsa-secp256k1",
+      "k": 4,
+      "calldata_bytes": 964,
+      "calldata_tokens": 1906,
+      "signature_tokens": 260.0,
+      "status": "ok",
+      "gas_used": 63210,
+      "estimate": 63210
+    },
+    {
+      "scheme": "ecdsa-secp256k1",
+      "k": 8,
+      "calldata_bytes": 1732,
+      "calldata_tokens": 3490,
+      "signature_tokens": 258.875,
+      "status": "ok",
+      "gas_used": 96226,
+      "estimate": 96226
+    },
+    {
+      "scheme": "ecdsa-secp256k1",
+      "k": 13,
+      "calldata_bytes": 2692,
+      "calldata_tokens": 5485,
+      "signature_tokens": 258.38461538461536,
+      "status": "ok",
+      "gas_used": 137556,
+      "estimate": 137556
+    },
+    {
+      "scheme": "ecdsa-secp256k1",
+      "k": 19,
+      "calldata_bytes": 3844,
+      "calldata_tokens": 7873,
+      "signature_tokens": 258.7368421052632,
+      "status": "ok",
+      "gas_used": 187129,
+      "estimate": 187129
+    },
+    {
+      "scheme": "ecdsa-secp256k1",
+      "k": 32,
+      "calldata_bytes": 6340,
+      "calldata_tokens": 13009,
+      "signature_tokens": 259.0625,
+      "status": "ok",
+      "gas_used": 294385,
+      "estimate": 294385
+    },
+    {
+      "scheme": "ecdsa-secp256k1",
+      "k": 64,
+      "calldata_bytes": 12484,
+      "calldata_tokens": 25702,
+      "signature_tokens": 259.109375,
+      "status": "ok",
+      "gas_used": 558604,
+      "estimate": 558604
+    },
+    {
+      "scheme": "ecdsa-secp256k1",
+      "k": 128,
+      "calldata_bytes": 24772,
+      "calldata_tokens": 51094,
+      "signature_tokens": 259.1796875,
+      "status": "ok",
+      "gas_used": 1087078,
+      "estimate": 1087078
+    },
+    {
+      "scheme": "ethfalcon-512 (ZKNOX main)",
+      "k": "direct verify()",
+      "calldata_bytes": 1284,
+      "calldata_tokens": 4017,
+      "status": "ok",
+      "gas_used": 1370574
+    },
+    {
+      "scheme": "ethfalcon-512 (ZKNOX main)",
+      "k": 1,
+      "calldata_bytes": 1380,
+      "calldata_tokens": 4062,
+      "signature_tokens": 3614.0,
+      "status": "ok",
+      "gas_used": 1384976,
+      "estimate": 1400759
+    },
+    {
+      "scheme": "ethfalcon-512 (ZKNOX main)",
+      "k": 2,
+      "calldata_bytes": 2564,
+      "calldata_tokens": 7811,
+      "signature_tokens": 3614.0,
+      "status": "ok",
+      "gas_used": 2737163,
+      "estimate": 2752946
+    },
+    {
+      "scheme": "ethfalcon-512 (ZKNOX main)",
+      "k": 3,
+      "calldata_bytes": 3748,
+      "calldata_tokens": 11560,
+      "signature_tokens": 3614.0,
+      "status": "ok",
+      "gas_used": 4089351,
+      "estimate": 4105134
+    },
+    {
+      "scheme": "ethfalcon-512 (ZKNOX main)",
+      "k": 4,
+      "calldata_bytes": 4932,
+      "calldata_tokens": 15312,
+      "signature_tokens": 3614.0,
+      "status": "ok",
+      "gas_used": 5441547,
+      "estimate": 5457330
+    },
+    {
+      "scheme": "ethfalcon-512 (ZKNOX main)",
+      "k": 5,
+      "calldata_bytes": 6116,
+      "calldata_tokens": 19058,
+      "signature_tokens": 3614.0,
+      "status": "ok",
+      "gas_used": 6793723,
+      "estimate": 6809506
+    },
+    {
+      "scheme": "ethfalcon-512 (ZKNOX main)",
+      "k": 6,
+      "calldata_bytes": 7300,
+      "calldata_tokens": 22810,
+      "signature_tokens": 3614.0,
+      "status": "ok",
+      "gas_used": 8145923,
+      "estimate": 8161706
+    },
+    {
+      "scheme": "ethfalcon-512 (ZKNOX main)",
+      "k": 7,
+      "calldata_bytes": 8484,
+      "calldata_tokens": 26556,
+      "signature_tokens": 3614.0,
+      "status": "ok",
+      "gas_used": 9498095,
+      "estimate": 9513878
+    },
+    {
+      "scheme": "ethfalcon-512 (ZKNOX main)",
+      "k": 8,
+      "calldata_bytes": 9668,
+      "calldata_tokens": 30308,
+      "signature_tokens": 3614.0,
+      "status": "ok",
+      "gas_used": 10850295,
+      "estimate": 10866078
+    },
+    {
+      "scheme": "ethfalcon-512 (ZKNOX main)",
+      "k": 9,
+      "calldata_bytes": 10852,
+      "calldata_tokens": 34057,
+      "signature_tokens": 3614.0,
+      "status": "ok",
+      "gas_used": 12202479,
+      "estimate": 12218262
+    },
+    {
+      "scheme": "ethfalcon-512 (ZKNOX main)",
+      "k": 10,
+      "calldata_bytes": 12036,
+      "calldata_tokens": 37806,
+      "signature_tokens": 3614.0,
+      "status": "ok",
+      "gas_used": 13554667,
+      "estimate": 13570450
+    },
+    {
+      "scheme": "ethfalcon-512 (ZKNOX main)",
+      "k": 11,
+      "calldata_bytes": 13220,
+      "calldata_tokens": 41552,
+      "signature_tokens": 3614.0,
+      "status": "ok",
+      "gas_used": 14906843,
+      "estimate": 14922626
+    },
+    {
+      "scheme": "ethfalcon-512 (ZKNOX main)",
+      "k": 12,
+      "calldata_bytes": 14404,
+      "calldata_tokens": 45304,
+      "signature_tokens": 3614.0,
+      "status": "ok",
+      "gas_used": 16259039,
+      "estimate": 16274822
+    },
+    {
+      "scheme": "ethfalcon-512 (ZKNOX main)",
+      "k": 13,
+      "calldata_bytes": 15588,
+      "calldata_tokens": 49050,
+      "signature_tokens": 3614.0,
+      "status": "over_tx_cap",
+      "estimate": 17626998
+    },
+    {
+      "scheme": "ethfalcon-512 (ZKNOX main)",
+      "k": 14,
+      "calldata_bytes": 16772,
+      "calldata_tokens": 52802,
+      "signature_tokens": 3614.0,
+      "status": "over_tx_cap",
+      "estimate": 18979198
+    }
+  ]
+}

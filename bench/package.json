@@ -1,0 +1,12 @@
+{
+  "name": "pq-quorum-gas-bench",
+  "private": true,
+  "type": "module",
+  "description": "Compiles the benchmark contracts with solc-js (the same compiler as native solc, built for Node).",
+  "dependencies": {
+    "solc": "0.8.25"
+  },
+  "overrides": {
+    "tmp": "0.2.7"
+  }
+}

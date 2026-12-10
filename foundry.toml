@@ -1,0 +1,14 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib"]
+optimizer = true
+optimizer_runs = 10000
+evm_version = "cancun"
+solc_version = "0.8.25"
+remappings = [
+  "ETHFALCON/=lib/ETHFALCON/src/",
+  "InterfaceVerifier/=lib/ETHFALCON/lib/InterfaceVerifier/src/",
+  "sstore2/=lib/ETHFALCON/lib/sstore2/contracts/",
+  "forge-std/=lib/ETHFALCON/lib/forge-std/src/",
+]
