@@ -69,6 +69,22 @@ python -m unittest discover -s tests -t .
 
 `python -m pqgas --k 19` prices a different quorum size.
 
+## What a web version could look like
+
+These are concept mockups of a web front end for this benchmark; the repository itself runs from the command line. The gas figures in them come from the calibrated model and the measured transactions, and match `python -m pqgas`.
+
+Calculator: pick a scheme and a quorum size, and see whether the check fits under the transaction cap.
+
+<img src="docs/ui-calculator.png" alt="Concept mockup: calculator showing a 13-signer ETHFALCON quorum at 1.05 times the transaction cap" width="820">
+
+Compare: every scheme at one quorum size, sorted by gas, against the cap.
+
+<img src="docs/ui-compare.png" alt="Concept mockup: twelve schemes compared for a 13-signer quorum, eight fit and four do not" width="820">
+
+On-chain evidence: the measured Falcon transactions, with the 13th signer refused by the chain.
+
+<img src="docs/ui-evidence.png" alt="Concept mockup: bar chart of measured Falcon quorum gas, with 13 and 14 signers over the cap" width="820">
+
 ## Limits
 
 - **Projections are only as good as their inputs.** The published rows take each verifier's execution gas from its authors' README, measured on their branches with their compiler settings, and add this repository's measured per-signer overhead. The proposed rows use draft EIP prices that may change.
